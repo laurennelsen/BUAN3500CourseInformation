@@ -254,6 +254,21 @@
 
 
 
+<exercise>
+<title>FAA Passenger Boarding (Enplanement) Data</title>
+
+<p>
+    Go to <url href="https://www.faa.gov/airports/planning_capacity/passenger_allcargo_stats/passenger">this link</url> and download the <q>CY 2025 Passenger Boarding Data
+</q>.
+</p>
+<p>
+    Make a story (made up of dashboards) like the one at <url href="https://public.tableau.com:9443/views/Airports_17962676522200/Story1?:language=en-US">this link</url>.
+</p>
+
+
+
+</exercise>
+
 
 
   </section>
